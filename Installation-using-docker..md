@@ -66,7 +66,7 @@ To get new features added in the bahmni-shiny app, you will need to upgrade the 
     docker attach shiny-app
         --inside the container
         cd /srv/shiny-server/
-        wget https://github.com/chethandeshpande/bahmni-shiny/archive/master.zip
+        wget https://github.com/ICT4H/bahmni-shiny/archive/master.zip
         unzip master.zip
         cp bahmni-shiny/app.properties bahmni-shiny-master/
         rm -rf bahmni-shiny
