@@ -1,0 +1,41 @@
+This guide will explain how to use the application. Before coming here please have a look on [How it works](https://github.com/ICT4H/bahmni-shiny/wiki/How-It-works), which will give an idea about a basic flow of the application.
+
+### Search Tab Usage:-
+This tab is mostly used for fetching the data for visualization. You can give a date range or fetch all the data applicable for the plugin. On successful fetch, it will show the data in a [datatable](https://rstudio.github.io/DT/) below apply button. This data can be downloaded in CSV by clicking on the download button below the data-table.
+
+### Bar & Chart Tab Usage:-
+On this tab, you can plot all the visualizations with the data fetched at search tab. Below are the type of visualizations available.
+
+#### Table View:-
+This shows a tabular view with the selected factors from the fetched data. You can download this data as CSV file by clicking on the download button.
+
+#### Line Chart/Bar Chart:-
+These charts are used to visualize the number of patients over a period of time using one or two factors and given interval. 
+- The X axis will be time series and Y axis will be the number of patients.
+- If only one factor is selected it will show lines/bars for each category in that factor of different color.
+- If selected two factors, it will create horizontal grids for every category of the second factor and show the lines/bars for every category of the first factor.
+- You can choose a time interval for time-series.
+- If the proportional checkbox is checked, the lines/bars will be created according to the percentage and not the numbers.
+- If you want to hide a particular line/bar, click on that category in legend section, that line/bar will be hidden. Clicking again will show that line/bar again.
+- If you want to show only a particular line/bar, double click on that category in legend section, all other lines/bars will be hidden. Double clicking again will show all the lines/bars again. 
+- For Line chart, there are standard functions which can be used to draw another line which will represent the `average`, `sum`, `standard deviation`, and `median` of the values.
+
+#### Histogram:-
+This will be the number of people for a range of selected continuous factor, e.g - `Age`. It can work with one or two factors.
+- The X axis will be ranges of select factor 1 and Y axis will be the number of patients.
+- Factor1 needs to be a continuous value, e.g.:- Age, Amount, Systolic Value.
+- When selected only one factor it will create ranges for the values and show bars with the height being the number of patients for that range.
+- When selected factor two it will create categories for the second factors create a legend and the bars will multiple colors according to the number of patients in that category for that range.
+- You can change the width for range using the slider.
+- The `Proportional` and `Time Interval` options are not used for this visualization.
+
+#### Box Plot:- 
+This plot is used to see the visualization of median values for continuous variables like `Age`, `Cost`, `Systolic Value` etc.
+- The X axis will be time series and Y axis will be the selected Factor1.
+- If selected second factors it will create one box for each category of the second factor with a different color.
+
+#### Map Plot:-
+Map plot is used to see the number of patients from different states/districts over a google map. It will show a small circle with the number of patients from that location. Clicking on the circle will show the name of the place. The `Factor2`, `Time Interval`, and `Proportional` are not used in this visualization.
+
+#### Scatter Plot:-
+This will be used to visualize two continuous variables over X & Y axis. We will always use Gender to color dots in two different colors.
