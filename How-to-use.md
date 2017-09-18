@@ -3,8 +3,20 @@ This guide will explain how to use the application. Before coming here please ha
 ### Search Tab Usage:-
 This tab is mostly used for fetching the data for visualization. You can give a date range or fetch all the data applicable for the plugin. On successful fetch, it will show the data in a [datatable](https://rstudio.github.io/DT/) below apply button. This data can be downloaded in CSV by clicking on the download button below the data-table.
 
+#### Adding a derived column:-
+For few visualization, you will need to add a derived column which is based on one or two other columns, e.g:- Visualizations based on Age Group. Here is how can you add a derived column.
+
+For the first time, you need to define the derived column.
+- Expand `Add Column` panel in search tab.
+- Go to the `New Column Definition` tab. Give the new column a name. Check the `Using Two Variables` checkbox if it uses two variables.
+- Add categories for different ranges. For every category give a name and variables to use and ranges for that category.
+- Click on add category. It will show the added category in a table.
+- Once done with all categories, click on save column definition. It will be stored in a json file which you can use later.
+
+Once you have defined the derived column, you can view and apply on `Saved Column Definitions` tab.
+
 ### Bar & Chart Tab Usage:-
-On this tab, you can plot all the visualizations with the data fetched at search tab. Below are the type of visualizations available.
+On this tab, you can plot all the visualizations with the data fetched at search tab. Below are the types of visualization available.
 
 #### Table View:-
 This shows a tabular view with the selected factors from the fetched data. You can download this data as CSV file by clicking on the download button.
