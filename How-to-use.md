@@ -39,3 +39,17 @@ Map plot is used to see the number of patients from different states/districts o
 
 #### Scatter Plot:-
 This will be used to visualize two continuous variables over X & Y axis. We will always use Gender to color dots in two different colors.
+
+On bar & charts tab for any visualization, you can add that to the dashboard by giving a unique title for that visualization. 
+
+### Dashboard Tab:- 
+On the dashboard tab, you will see all the visualizations added to the dashboard of that plugin. For every visualization, you will see a collapse panel with the given title for the visualization. Expanding that collapse panel will show a date range and `Apply` button to fetch the data for the visualization. You can provide a date range and see the visualization for available data after clicking on `Apply` button.
+
+You can remove a visualization from the dashboard by clicking on `Remove from Dashboard`.
+
+#### Note:-
+While adding a visualization to the dashboard, please make sure to give it a unique title. If there is an existing visualization, it will be replaced with the current one. To avoid duplication of visualization names you can have title in below format
+
+ `<Factor1> <Factor2 if Present> <Prapotioanl if applicable> <Chart Type> over <Time Interval>.`
+
+E.g., If you are viewing a bar chart for Gender in different states over quarters, you can name it `Gender State Bar Chart Over Quarters`. 
