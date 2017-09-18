@@ -38,7 +38,9 @@ All the data related to the application will be stored in a folder on the host m
     create table users(username varchar primary key, password varchar);
     insert into users values('demo','$2a$12$aZyMtR.kaSqrpK2h/ID43utwz8bS6g.aovQW9z0/kvhlcnwYPfsfe');
 
-The above hash is the result of bcrypt::hashpw('12345') in R. Where 12345 is the password.
+- The above hash is the result of bcrypt::hashpw('12345') in R, Where 12345 is the password.
+- To give a different password go to R console and run `bcrypt::hashpw('<password>')` and use the output as password in `insert into statement`.
+- The above sqlite file path will be the value of `sqliteDbFilePath` in `app.properties`.
 
 ### Create a container with the locally created image
     docker run --name shiny-app -it -v /var/lib/bahmni-shiny/:/bahmni-shiny/ -p 3838:3838 shiny-local /bin/bash
